@@ -1,2 +1,2 @@
-### Tutorials
-* [Attaching media players to an entity](entity-tutorial)
+### Articles
+[Getting Started](../Getting-Started)
