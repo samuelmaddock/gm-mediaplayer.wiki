@@ -17,7 +17,7 @@ GlobalPlayer = MediaPlayer.Create( 'global' )
 
 In some cases, media may want to be localized to a certain entity within the game world. An example might be a  television or theater.
 
-The following code is a partial example of a scripted entity, without boilerplate code, which will properly install a media player object. For a complete example, check out the [mediaplayer_example](https://github.com/pixeltailgames/gm-mediaplayer/blob/master/lua/entities/mediaplayer_example/shared.lua) entity script.
+The following code is a partial example of a scripted entity, without boilerplate code, which will properly install a media player object. For a complete example, check out the [mediaplayer_tv](https://github.com/pixeltailgames/gm-mediaplayer/blob/master/lua/entities/mediaplayer_tv/shared.lua) entity script.
 
 ```lua
 -- Always inherit the `mediaplayer_base` entity
